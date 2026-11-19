@@ -5,7 +5,7 @@ export const site = {
   tagline: "Custom Food Trailers & Mobile Kitchens in Nevada",
   description:
     "Battle Born Custom Trailers builds custom food trailers and mobile kitchens in Nevada — fabrication, wraps, permits and business guidance from design to launch.",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://battleborncustomtrailers.com").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.battleborncustomtrailers.com").replace(/\/$/, ""),
   email: "battleborntrailers@gmail.com",
   region: "Nevada",
   founded: 2024,
