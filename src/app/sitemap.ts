@@ -25,5 +25,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/services", 0.8, "monthly"),
     page("/interiors", 0.8, "monthly", INTERIORS.map((i) => i.img)),
     page("/about", 0.7, "monthly", ["/assets/video/one-year.jpg", "/assets/video/team.jpg"]),
+    page("/privacy-policy", 0.3, "yearly"),
   ];
 }

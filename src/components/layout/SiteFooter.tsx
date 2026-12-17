@@ -81,7 +81,10 @@ export function SiteFooter() {
           <span>
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </span>
-          <span>Hablamos Español</span>
+          <span className="footer-legal">
+            <span>Hablamos Español</span>
+            <Link href="/privacy-policy">Privacy Policy</Link>
+          </span>
           <a className="powered-by" href="https://www.nexoradigital.live/" target="_blank" rel="noopener noreferrer">
             <span>Powered by</span>
             <Image src="/assets/img/nexora-logo.png" alt="" width={24} height={24} />
